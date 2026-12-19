@@ -5,8 +5,8 @@ spring:
 
   datasource:
     url: jdbc:postgresql://localhost:5432/rebuild_db
-    username: ${DB_USERNAME:postgres}
-    password: ${@Kl13b055}
+    username: postgres
+    password: '@Kl13b055'
     driver-class-name: org.postgresql.Driver
 
   jpa:
