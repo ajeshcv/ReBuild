@@ -1,0 +1,42 @@
+visualization:
+  mask_alpha: 0.40
+
+  draw_masks: true
+  draw_boxes: true
+  draw_labels: true
+  draw_confidence: true
+  draw_contours: true
+
+  box_thickness: 2
+  contour_thickness: 2
+
+  font_scale: 0.65
+  font_thickness: 2
+
+  jpeg_quality: 95
+
+  comparison_max_width: 2400
+
+colors:
+  concrete: "#94A3B8"
+  brick: "#EF4444"
+  wood: "#EAB308"
+  tile: "#06B6D4"
+  gypsum_board: "#E2E8F0"
+  foam: "#A855F7"
+  general_w: "#F97316"
+  stone: "#78716C"
+  plastic: "#22C55E"
+  pipes: "#3B82F6"
+
+display_names:
+  concrete: Concrete
+  brick: Brick
+  wood: Wood
+  tile: Tile
+  gypsum_board: Gypsum Board
+  foam: Foam
+  general_w: General Waste
+  stone: Stone
+  plastic: Plastic
+  pipes: Pipes

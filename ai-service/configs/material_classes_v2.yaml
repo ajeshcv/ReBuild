@@ -1,0 +1,24 @@
+# ReBuild V2 - Proposed unified material taxonomy
+# Status: Pending semantic harmonization
+
+version: 2
+status: proposed
+
+nc: 15
+
+names:
+  0: concrete
+  1: brick
+  2: wood
+  3: tile
+  4: gypsum_board
+  5: foam
+  6: general_w
+  7: stone
+  8: plastic
+  9: pipes
+  10: metal
+  11: glass
+  12: cardboard
+  13: fabric
+  14: fill_dirt

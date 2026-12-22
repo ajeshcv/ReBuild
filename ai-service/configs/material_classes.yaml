@@ -1,0 +1,14 @@
+
+# ReBuild material class mapping
+
+names:
+  0: concrete
+  1: brick
+  2: wood
+  3: tile
+  4: gypsum_board
+  5: foam
+  6: general_w
+  7: stone
+  8: plastic
+  9: pipes

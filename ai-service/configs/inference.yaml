@@ -1,0 +1,49 @@
+application:
+  name: ReBuild AI Service
+  version: "0.1.0"
+  environment: development
+
+runtime:
+  device: auto
+  allow_cpu_fallback: true
+
+models:
+  material:
+    enabled: true
+    name: rebuild_material_v1
+    version: "1.0.0"
+    architecture: yolo11n-seg
+    weights: ai-service/runs/training/rebuild_material_v1/weights/best.pt
+    class_mapping: ai-service/configs/material_classes.yaml
+    expected_classes: 10
+
+  metal:
+    enabled: false
+    experimental: true
+    name: rebuild_metal_v1
+    weights: ai-service/runs/training/rebuild_metal_v1/weights/best.pt
+
+inference:
+  image_size: 640
+  confidence_threshold: 0.25
+  iou_threshold: 0.50
+  max_detections: 100
+  retina_masks: true
+
+image:
+  max_upload_size_mb: 20
+  max_image_pixels: 25000000
+  allowed_formats:
+    - JPEG
+    - PNG
+    - WEBP
+
+output:
+  include_bounding_boxes: true
+  include_segmentation_polygons: true
+  include_pixel_area: true
+  include_area_percentage: true
+  save_visualization: false
+
+logging:
+  level: INFO
